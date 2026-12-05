@@ -1,0 +1,20 @@
+name: Update LeetCode stats
+on:
+  schedule:
+    - cron: "41 1 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/leetcode.yml"]
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/leetcode.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/leetcode.svg
+          git diff --cached --quiet || (git commit -m "Update LeetCode stats" && git push)
