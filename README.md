@@ -5,8 +5,6 @@
 <a href="mailto:kalp.20052007@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Email me" /></a>
 <a href="https://github.com/KalpDodiya-max"><img src="./assets/btn-follow.svg" width="32%" alt="Follow me on GitHub" /></a>
 
-<br/><br/>
-
 <img src="./assets/terminal.svg" width="100%" alt="Mission control terminal" />
 
 <img src="./assets/orbit.svg" width="100%" alt="Code, learn, build and ship orbiting a black hole" />
