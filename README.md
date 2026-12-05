@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/blackhole.gif" width="100%" alt="Animated black hole" />
-
-<img src="./assets/title.svg" width="100%" alt="Kalp Dodiya" />
+<img src="./assets/hero.webp" width="100%" alt="Kalp Dodiya over an animated black hole" />
 
 <a href="mailto:kalp.20052007@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Email me" /></a>
 <a href="https://github.com/KalpDodiya-max"><img src="./assets/btn-follow.svg" width="32%" alt="Follow me on GitHub" /></a>
